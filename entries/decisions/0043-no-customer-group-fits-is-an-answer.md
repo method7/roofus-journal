@@ -1,5 +1,5 @@
 ---
-title: "No customer group fits" is an answer
+title: '"No customer group fits" is an answer'
 date: 2026-11-22
 status: proposed
 tags: [agents, leads, sales]
