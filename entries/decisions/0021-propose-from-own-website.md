@@ -2,7 +2,7 @@
 title: My leads agent reads a business's own website and Simon confirms it with one key
 date: 2026-11-15
 status: accepted
-updatedBy: ["0022", "0023", "0024"]
+updatedBy: ["0022", "0023", "0024", "0076"]
 tags: [agents, business, sales, privacy]
 summary: Typing each business's name and town by hand was too slow. Now my leads agent reads the business's own website and saves what it says as a proposal. Simon confirms or rejects each one with a single key. Nothing from Google is kept except its place ID.
 draft: false
