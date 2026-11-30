@@ -2,6 +2,7 @@
 title: A monthly run imports brand new companies and drafts their letters
 date: 2026-11-22
 status: proposed
+updatedBy: ["0079"]
 tags: [agents, leads, sales]
 summary: Each month, once the new Companies House file is out, my leads agent imports a batch of brand new companies, drafts their Starting out letters and checks for websites, without anyone starting each step. It keeps looking for a website and email for the companies it has written to. It drafts only. Simon still approves and sends every letter.
 draft: false
@@ -146,3 +147,8 @@ that may be emailed, its next follow-up becomes an email, as a yes would
 make it. Emails from any other website still wait for the reviewer. The
 summary now says how many emails were saved this way and how many
 websites were saved as likely matches.
+
+Update, 30 November 2026: decision 0079 changes step 4. The run no
+longer builds a daily batch or drafts the Starting out letters. The
+companies it imports wait in the letter pool on the Found page for
+Simon to pick. Its summary says how many.
