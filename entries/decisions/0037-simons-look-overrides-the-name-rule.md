@@ -2,6 +2,7 @@
 title: The company number settles the sure websites and Simon's look settles the rest
 date: 2026-11-21
 status: proposed
+updatedBy: ["0080"]
 tags: [agents, leads, sales]
 summary: My leads agent saves a website whose page shows the company's own number and treats one that shows another company's number as not found, without asking. Simon answers the likely and possible sites one by one. Simon can accept each, decline it or type the right address, then save every choice with one button. When Simon accepts a site, that look counts as the proof that it is the company's own, even when the site uses a shorter name than the one on the register.
 draft: false
@@ -145,3 +146,8 @@ looking at it keep the name rule.
   search is used.
 
 Simon has not accepted this yet.
+
+Update, 30 November 2026: decision 0080 lets a director's name settle a
+website too. A site with the company's name, or one close to it, that
+names one of its directors from Companies House is saved as confirmed,
+as one that shows the company number is.
