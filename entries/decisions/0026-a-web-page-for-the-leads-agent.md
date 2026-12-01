@@ -2,6 +2,7 @@
 title: The leads agent gets a web page on Simon's Mac
 date: 2026-11-16
 status: accepted
+updatedBy: ["0082"]
 tags: [agents, leads, security]
 summary: Simon chose a web page for the leads agent's daily work, rather than a menu in the terminal. It does what the commands do, through the same code. Only that Mac can open it. The first piece built is the overview of what's waiting. The screens for each job come next, one at a time.
 draft: false
@@ -95,3 +96,11 @@ is built, its link names the command that does the same job.
   every accepted email until it is logged as sent.
 - The page is one more thing to start before work. While it runs, its
   address is the key to the records, so it is never shared.
+
+Update, 1 December 2026: decision 0082 makes two buttons on the daily
+queue work without the "are you sure?" step, as Simon asked. Approve and
+Approve letter only approve, so nothing goes out. Send approved sends
+every approved email, one at a time, each checked again first and
+stopping at the daily limit: the press of a button that says what it
+does and how many it sends takes the step's place. Everything else that
+sends something still asks first.
