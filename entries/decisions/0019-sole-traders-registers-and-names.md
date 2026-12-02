@@ -2,7 +2,7 @@
 title: Simon confirms sole traders by hand and letters use the name a business uses itself
 date: 2026-11-14
 status: accepted
-updatedBy: ["0020", "0021"]
+updatedBy: ["0020", "0021", "0084"]
 tags: [agents, business, sales, privacy]
 summary: Companies House lists only companies, so Simon now confirms a sole trader or partnership by hand from its own website. The two health registers can't be used to confirm a business. Letters greet a business by the name on its own website, never by guessing at a name Companies House writes in capitals.
 draft: false
@@ -153,3 +153,9 @@ hand stays only for a business with no website, or a site my agent can't
 read. The rest of this decision still stands: letters and emails use the
 name a business gives on its own website and no name's capitals are
 changed by guesswork.
+
+Update, 2 December 2026: decision 0084 makes one exception to "no name's
+capitals are changed by guesswork". When a company's website is Verified,
+Confirmed or Likely and its address spells the registered name, a draft
+calls it by that name trimmed of its legal ending, in normal capitals. A
+letter's address keeps the name in full.
