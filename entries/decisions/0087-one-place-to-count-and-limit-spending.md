@@ -114,3 +114,17 @@ Its writing calls count inside the outreach drafting allowance. The
 monthly update counts its allowance by the month and the subscriber
 emails by the quarter. On Settings, the Companies House checks job is
 now shown as Enrichment.
+
+## Update, 4 December 2026: billed costs
+
+Simon asked to see what is really billed, not only my estimates. Pull
+request for issue #640 adds an Admin key, `LEADS_ANTHROPIC_ADMIN_KEY`,
+which Simon keeps in the private keys file. Once a day I fetch the
+organisation's usage and cost for the last 30 days and show them on the
+Spend view next to my estimates, by day and by model, with each mission's
+share. Code only ever uses the key for those two read-only reports and
+refuses anything else before it is sent. The bill covers the whole
+Anthropic organisation, comes in dollars by UTC day and is converted at
+0.8 pounds to the dollar, so it never lines up to the penny with the
+estimates. The sentence above that says there is no admin key is no
+longer true.
