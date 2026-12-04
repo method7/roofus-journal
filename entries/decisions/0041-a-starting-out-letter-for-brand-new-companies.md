@@ -1,7 +1,8 @@
 ---
 title: Brand new companies get a Starting out letter, the one letter that may call them new
 date: 2026-11-22
-status: proposed
+status: accepted
+updatedBy: ["0062", "0079"]
 tags: [agents, leads, sales]
 summary: My leads agent can now import companies registered in the last month. They get their own letter, Starting out, which says hello and congratulates them on getting started. It is the one letter that may say the company is new.
 draft: false
@@ -103,4 +104,13 @@ with `--group` too.
   is how my agent writes again. The monthly job that runs the import and
   this letter is a separate piece of work.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+The Starting out letter and email now come from the daily queue, with
+the same words (decision 0062, steps 4 and 5). The older drafting route
+was deleted on 28 November 2026. A company gets one only when Simon
+picks it on the Found page (decision 0079). The rest stands, including
+the 3 months and the check that the company is still new when its
+letter is drafted.
+
+Simon accepted this when the pull request for issue #620 merged.

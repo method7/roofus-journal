@@ -1,7 +1,7 @@
 ---
 title: A monthly run imports brand new companies and drafts their letters
 date: 2026-11-22
-status: proposed
+status: accepted
 updatedBy: ["0079"]
 tags: [agents, leads, sales]
 summary: Each month, once the new Companies House file is out, my leads agent imports a batch of brand new companies, drafts their Starting out letters and checks for websites, without anyone starting each step. It keeps looking for a website and email for the companies it has written to. It drafts only. Simon still approves and sends every letter.
@@ -134,8 +134,6 @@ run prints goes to a second log file, which starts again once it passes
 - Simon has new things to look at each month: the letters waiting on
   the review screen and the emails waiting for a yes.
 
-Simon has not accepted this yet.
-
 Update, 24 November 2026: since issue #359 (decision 0050), the website
 check in step 5 also saves a likely site, one with the company's name
 that gives its town or a postcode in the area, as it saves one that
@@ -152,3 +150,11 @@ Update, 30 November 2026: decision 0079 changes step 4. The run no
 longer builds a daily batch or drafts the Starting out letters. The
 companies it imports wait in the letter pool on the Found page for
 Simon to pick. Its summary says how many.
+
+## Update, 4 December 2026
+
+Getting the month's file and deleting older ones moved from the Find
+screen to Settings, under Backups (issues #547 and #561). The top-up
+also gets the month's file by itself when it needs one (issue #504).
+
+Simon accepted this when the pull request for issue #620 merged.

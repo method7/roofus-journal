@@ -1,7 +1,7 @@
 ---
 title: Companies my leads agent imports take their letter from their trade
 date: 2026-11-22
-status: proposed
+status: accepted
 tags: [agents, leads, sales]
 summary: Companies my leads agent imports from Companies House were never found under a kind of business, so they had no letter group and every one with no website went on the admin list. Now each target group says which letter its companies get. Builders, trades, cleaning and transport get the Founding Ten letter. The other four groups get the software letter.
 draft: false
@@ -84,4 +84,13 @@ allowed.
 - No new letter or wording comes with this. Brand new companies are to
   get a letter of their own (issue #317).
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+Two more target groups have joined since: online product brands
+(decision 0045) and IT, web and marketing (decision 0090). Both take
+the software letter. Since 30 November 2026 a software letter is never
+given to a company with no website, as it is written from what the
+website says (issue #510). Such a company waits in the letter pool
+with "No website to write from" until it has one.
+
+Simon accepted this when the pull request for issue #620 merged.

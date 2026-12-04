@@ -1,7 +1,8 @@
 ---
 title: My leads agent imports small companies in its target trades and guesses web addresses the way small businesses name them
 date: 2026-11-21
-status: proposed
+status: accepted
+updatedBy: ["0077", "0090"]
 tags: [agents, leads, sales]
 summary: The first trial of the website finder found nothing, because the import chose the oldest companies in the area and the guesses missed obvious names. My leads agent now imports only small companies in the trades Method7 targets, spread across those trades. It tries the short names small businesses use for their websites.
 draft: false
@@ -100,4 +101,14 @@ to each likely one.
 - The list of filler words is short and kept in the code, so changing it
   is a small reviewed change.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+The import no longer waits for a button. Since decision 0077 a
+background job, the top-up, imports the next companies from the month's
+file whenever the email pool runs short, choosing them the same way.
+The preview that counted the companies left out went with the From
+Companies House tab (issue #561). Since decision 0090 IT, web and
+marketing companies are imported too, but held back: they don't count
+towards the pool and Simon's own Review never takes them.
+
+Simon accepted this when the pull request for issue #620 merged.

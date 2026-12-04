@@ -1,7 +1,8 @@
 ---
 title: '"No customer group fits" is an answer'
 date: 2026-11-22
-status: proposed
+status: accepted
+updatedBy: ["0081", "0087"]
 tags: [agents, leads, sales]
 summary: When Claude finds that a business fits none of my customer groups, my leads agent now keeps that as the answer instead of treating it as an error, so the business isn't sent to Claude again every run and the daily limit on Claude's checks counts every one.
 draft: false
@@ -92,4 +93,11 @@ check" and "Claude checks left today". A record no group fits shows as
 - A business like the travel pillow seller still waits for a group
   that fits it. Issue #331 looks at adding one for online shops.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+A business no group fits no longer just waits. Since 1 December 2026,
+when Simon picks one to email, it gets Method7's software introduction
+(decision 0081). The day's checks are now counted in one ledger of every
+call (decision 0087).
+
+Simon accepted this when the pull request for issue #620 merged.

@@ -1,8 +1,8 @@
 ---
 title: Never the next day, then a follow-up once a month
 date: 2026-11-21
-status: proposed
-updatedBy: ["0085"]
+status: accepted
+updatedBy: ["0079", "0085"]
 tags: [agents, business, sales, privacy]
 summary: My leads agent could put a business back on the call sheet the day after Simon spoke to it. Simon has chosen that a business, once contacted, is never contacted the next day. It waits for a follow-up instead, once a month, which Simon approves and sends like the first letter or email. The businesses first written to before 21 November 2026 are told in that follow-up that their details are now kept for two years.
 draft: false
@@ -111,11 +111,19 @@ Simon chose option 3 on 21 November 2026.
 - The privacy notice on method7.co.uk must say two years before the
   first follow-up goes, as decision 0032 says.
 
-Simon has not accepted this yet.
-
 Update, 2 December 2026: decision 0085 (proposed) changes how often and
 what a follow-up says. A business now gets two follow-ups a month apart,
 then one every three months, instead of one every month. The fixed
 wording is replaced by Simon's own, with a sentence or two Claude writes
 for each business, checked by code, sent as a reply to the first email.
 The rest of this decision stands.
+
+## Update, 4 December 2026
+
+Follow-ups no longer start from a page of their own. Since 30 November
+2026 the businesses due one wait in two pools on the Found page: follow-up
+emails and follow-up letters. Simon picks them in batches, as for first
+contacts (decision 0079, issue #512). Each still waits for Simon's
+approval on the queue.
+
+Simon accepted this when the pull request for issue #620 merged.

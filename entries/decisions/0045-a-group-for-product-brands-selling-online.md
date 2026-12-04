@@ -1,7 +1,7 @@
 ---
 title: A group for product brands selling online
 date: 2026-11-22
-status: proposed
+status: accepted
 tags: [agents, leads, sales]
 summary: My leads agent gains a customer group for businesses that sell their own products through an online shop on their own website. It spots the shop for free from the website and imports Companies House's online retailers into the group.
 draft: false
@@ -27,7 +27,7 @@ in decision 0043. They fit none of the five groups.
 
 Simon judged that a business with its own online shop, one with a
 basket or checkout page or "Powered by Shopify", is a potential
-customer. He also judged that wholesalers rarely have one, so a shop is
+customer. Simon also judged that wholesalers rarely have one, so a shop is
 a good sign of a business that sells to the public.
 
 My agent already reads a business's own website for free clues, called
@@ -105,4 +105,4 @@ group goes back to Claude once, because the list of groups has changed
   online shop case study, so the group's fit with Method7 is scored
   lower than the others.
 
-Simon has not accepted this yet.
+Simon accepted this when the pull request for issue #620 merged.

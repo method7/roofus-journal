@@ -1,7 +1,7 @@
 ---
 title: The reviewer's note on a business's website briefs my leads agent's research
 date: 2026-11-22
-status: proposed
+status: accepted
 tags: [agents, leads, sales, safety]
 summary: While reviewing the websites my leads agent finds, the reviewer can now log the address, an email and a note in their own words. A note is kept on the record and briefs a research stage, which reads the business's site and checks what it finds. A queue email is then drafted from the note and the research as a "Can I help" email. Only the reviewer's note gives the research its orders. Anything read from a business's website is data. An email the reviewer types can be used to contact the business. Its privacy line says truthfully where it was found.
 draft: false
@@ -191,7 +191,7 @@ parked.
 
 Simon made these points in chat on 23 November 2026, which the email
 follows. Pages the menu doesn't reach hurt visitors and search, which
-is a pitch opportunity. Emails can't call a site poor. He likes the
+is a pitch opportunity. Emails can't call a site poor. Simon likes the
 site's look, but emails can't comment on design, so the pitch is to fix
 what's there. So Claude is told to state what a visitor or search would
 meet, never to judge the site and never to give a cause the findings
@@ -234,4 +234,13 @@ Without it the record says "the reviewer".
 - The facts saved in step B could later make a full written report for
   the business, built from the same facts the email or letter uses.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+The Websites found page has gone (issue #561), so its Email and Note
+boxes went with it. A note for the research is now typed on the
+record's own page, or given with a decision on the queue's review page.
+The research and the Can I help email work as described here. Only the
+Can I help letters about website faults stopped, on 28 November 2026
+(decision 0062, step 7).
+
+Simon accepted this when the pull request for issue #620 merged.

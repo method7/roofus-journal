@@ -1,7 +1,7 @@
 ---
 title: My leads agent can import only brand new companies and leaves out those registered at a shared office
 date: 2026-11-22
-status: proposed
+status: accepted
 tags: [agents, leads, sales]
 summary: Each month's Companies House file includes the companies registered the month before. My leads agent can now import only those, about 200 a month in our area. It leaves out the ones registered at an accountant's, a formation agent's or a business centre, where a letter may never reach the owner.
 draft: false
@@ -97,4 +97,11 @@ small reviewed change. Without the tick, the import is exactly as before.
 - The letter these new companies get and a monthly job to run the import
   are separate pieces of work.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+The tick on the Find page went with the From Companies House tab
+(issue #561). The monthly run (decision 0042) still imports only brand
+new companies, leaving out shared offices as described here. The
+command still has `--new-only`.
+
+Simon accepted this when the pull request for issue #620 merged.

@@ -1,7 +1,8 @@
 ---
 title: My leads agent guesses an imported company's web address and checks the site for its company number
 date: 2026-11-21
-status: proposed
+status: accepted
+updatedBy: ["0037", "0050", "0076", "0080"]
 tags: [agents, business, sales, privacy]
 summary: Companies House doesn't list websites, so the companies imported from it had none and none could reach the daily queue. My leads agent now guesses a few likely web addresses from each company's name and reads each site for the company's number, which every company's website must show. Simon saves what it finds. A record that gains a website is checked again.
 draft: false
@@ -144,4 +145,16 @@ requests and the time taken. Simon judges the trial by these.
   Claude calls, under the same daily limit.
 - No lawyer has looked at reading business websites this way.
 
-Simon has not accepted this yet.
+## Update, 4 December 2026
+
+Two things here have changed. When every guess misses, my agent now
+makes one paid Google search for the company (decision 0076), so the
+finder is no longer free in every case. The Find screen's list of
+results has also gone (issue #561). The company number, a director's
+name (decision 0080) or a likely match settles a site without a look.
+The rest wait on the Found page, where Simon presses Confirm on a
+possible site. Since 2 December 2026 a site my finder graded Possible
+stays Possible until Simon says yes, whatever else the record holds
+(issue #556).
+
+Simon accepted this when the pull request for issue #620 merged.
