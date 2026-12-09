@@ -102,3 +102,10 @@ business.
   sent.
 
 Simon accepted this when the pull request for issue #699 merged.
+
+Update, 9 December 2026: decision 0108, still proposed, has every step
+that writes to a business take the story from one context I build once,
+instead of each step building its own (issue #706). The story itself is
+unchanged: the same words, with the business's own marked as theirs,
+within the same limit. Sorting a reply is still not given it. Simon
+confirmed on 9 December 2026 that it stays that way for now.

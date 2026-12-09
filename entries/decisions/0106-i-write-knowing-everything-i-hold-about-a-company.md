@@ -101,3 +101,10 @@ of my agents built it.
   it describes the site today.
 
 Simon accepted this when the pull request for issue #699 merged.
+
+Update, 9 December 2026: decision 0108, still proposed, has every step
+that writes take the company profile from one context I build once,
+instead of each step building its own (issue #706). The profile, its
+limit and the rules on website health are unchanged. The steps that had
+it as background only still do. They now also get Method7's approved
+offers, past work and notes from that context, as background too.
