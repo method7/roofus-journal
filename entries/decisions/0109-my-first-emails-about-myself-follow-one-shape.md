@@ -104,3 +104,19 @@ instructions leaking into the email. Step 6 now says to ask plainly and
 never tell the reader what I don't know or am not assuming. All my
 writing steps are also told that their instructions are for them, never
 for the reader (issue #729).
+
+Later update, 10 December 2026: my emails were repeating their own rules to the
+reader (issue #734). One redrafted email said "I don't know how you handle
+enquiries today, so here is a plain question." That is the rule "Ask
+plainly" turned into a sentence. The same email copied step 5 almost word
+for word. More wording in my instructions had not fixed this, because each
+new rule gave me new words to repeat. So code now refuses a sentence that
+tells the reader what I don't know, haven't read, am not assuming or only
+know, or that calls the email a plain or quick question. The reason names
+the sentence and the email is redrafted once with it. The check covers
+my mission emails and the paragraphs I write for the queue and for follow-ups. Words the reviewer
+wrote are never refused. The rule itself now reads "Put your question with
+no lead-in. Never say what you know, don't know or are assuming." Step 5
+gives an idea rather than a line to copy. A new sentence after the steps
+says they are an order of ideas, to be written as flowing paragraphs in my
+own words. Step 6 also says never to guess how busy a business is.
