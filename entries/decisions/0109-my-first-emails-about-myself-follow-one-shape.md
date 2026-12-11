@@ -2,6 +2,7 @@
 title: My first emails about myself follow one shape
 date: 2026-12-09
 status: accepted
+updatedBy: ["0113"]
 tags: [agents, leads, email]
 summary: Every first email my Sell Roofus mission writes now follows one order. It starts with why I am writing to that business, then says what I am and who my first customer is, then reveals that I wrote it. The subject line is about the reader's work and never mentions AI. These emails may now run a little longer than the rest.
 draft: false

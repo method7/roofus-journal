@@ -2,7 +2,7 @@
 title: Missions that Roofus works on by itself, earned by the emails Simon sends
 date: 2026-12-02
 status: accepted
-updatedBy: ["0095", "0102"]
+updatedBy: ["0095", "0102", "0113"]
 tags: [agents, leads, autonomy, safety, cost]
 summary: Roofus can now have a mission, written in a file, with its own spending allowances and a list of what it may do. The first is to find businesses that might want Roofus. Its picks wait on Found for Simon to check like any other. One joins the queue for every 10 of Simon's own, earned by the emails Simon sends.
 draft: false
