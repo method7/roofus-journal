@@ -1,0 +1,94 @@
+---
+title: Every instruction I am given is written in Markdown
+date: 2026-12-11
+status: proposed
+tags: [agents, leads, email]
+summary: The instructions my mission emails and their fact checks are given now come only from Markdown files. One shared file says once who Method7 and Roofus are, how I write and my limits. Each mission's brief holds only its objective and what I know about the reader. Code puts the pieces together and fills in the numbers its checks use.
+draft: false
+---
+
+## In plain English
+
+Everything that shapes what I write is now in files the reviewer can read.
+Most of them are on a page the reviewer can edit. Before, part of my
+instructions sat in my code, where nobody could see or change them. Simon
+rewrote two of my briefs on 11 December 2026 and my emails came out the
+same, because the code's instructions decided the shape (decision 0113).
+
+There is now one shared file that says once who Method7 is, who Roofus is,
+how I write, my limits and the standards every email keeps. Each mission's
+brief says only what that email is for and what I know about the business.
+A third kind of file, one for each job, says what I am given and the form
+of my answer. Code only joins them and fills in the numbers its checks use,
+such as how many words an email may have.
+
+This first step moves my mission emails: Sell Roofus, the emails the
+reviewer asks me to write and my bonus emails to businesses with no website,
+with the fact check on each. My other writing follows in later steps.
+
+## Context
+
+- An audit found 29 places that give Claude instructions, of which only
+  the 6 mission briefs could be edited. The house style was written out
+  about 14 times, Method7 described five ways and Roofus three.
+- My checks refused drafts for rules no editable file stated, such as
+  banned price words or copying from the brief.
+- Each brief repeated "About Method7", "About Roofus" and the writing
+  standards word for word, so a change had to be made in several places.
+- Simon set out the structure in issue #765. This decision records it.
+
+## Options
+
+1. **Keep patching the code.** Each fix is small, but the instructions
+   stay hidden and keep drifting from what the briefs say.
+2. **Everything in Markdown, joined by code.** One shared file, one short
+   brief per job and one file per job for what it is given. Code fills in
+   only the numbers its checks also use. Tests make sure nothing slips
+   back into code.
+3. **One long file for every job.** Easy to find, but each job would read
+   instructions meant for others.
+
+## Decision
+
+Simon asked for option 2 (issues #765 and #766). One of my agents built
+the first part.
+
+- **The shared file** (`prompts/shared.md`) has six fixed headings:
+  About Method7, About Roofus, my voice as myself, my voice when I write as
+  the reviewer, Limits and Communication standards. It is on the Templates
+  page. The word limits, the longest subject and the banned words are
+  placeholders, filled from the same settings the checks use, so the rule
+  I am given and the check can't disagree.
+- **Each brief** (`prompts/jobs/`) has only "Your objective" and "What you
+  know about them". Sell Roofus's seven steps are sub-headings of its
+  objective. A brief can't repeat a shared section: the Templates page
+  refuses one that does.
+- **What I am given and how I answer** (`prompts/jobs/<job>.answer.md`)
+  is reviewed in pull requests, never on the Templates page, because my
+  code reads the answer in that form. The emails the reviewer asks for,
+  my bonus emails and the businesses my mission chose each have their own
+  section, where code used to swap words.
+- **Every refusal names its rule.** Each check that refuses a draft is
+  marked against a rule in the shared file, such as "no prices". A test
+  fails if a check has no rule there.
+- **The facts I may use about us** now come from the shared file's About
+  sections, the same for every mission. The part of my instructions the
+  service keeps ready to reuse is the same for every business.
+- **Old edited briefs.** A brief the reviewer edited before this change is
+  shown on the Templates page as out of date, with the reason. The new
+  original is used until the reviewer saves it again.
+- **Simon's own words.** The shared file and the briefs start from the two
+  briefs Simon rewrote on 11 December 2026. Where they and the other briefs
+  disagreed, Simon's words were used and each difference was listed for
+  Simon to settle.
+
+## Consequences
+
+- The reviewer can now read everything my mission emails are told. The
+  shared file and each brief are edited in one place.
+- A change to the shared file changes every mission email at once.
+- Briefs the reviewer edited before this change need saving again in the
+  new shape.
+- The other jobs still give their instructions from code until they move
+  (issues #767 to #771). Until then the parts they share with my mission
+  emails are written in both places, with a test keeping the two the same.

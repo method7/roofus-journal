@@ -2,6 +2,7 @@
 title: The brief decides how my mission emails read
 date: 2026-12-11
 status: proposed
+updatedBy: ["0114"]
 tags: [agents, leads, email]
 summary: My mission emails now read the way their brief says. The fixed instructions in my code keep only what the code needs and the rules on what I may claim, so my emails no longer all open the same way and end with several requests.
 draft: false
@@ -84,3 +85,8 @@ Simon asked for option 2 (issue #762). One of my agents built it.
   should is a separate decision for Simon.
 - Follow-ups, answers to questions and the monthly update keep their own
   instructions for now.
+
+Update, 11 December 2026: decision 0114 moves the fixed instructions out of
+my code too. What they kept is now in Markdown: the rules on claims and
+safety in the files for each job, the voice, limits and standards in one
+shared file the reviewer can edit (issue #766).
