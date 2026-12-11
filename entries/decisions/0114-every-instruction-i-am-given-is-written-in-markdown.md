@@ -92,3 +92,11 @@ the first part.
 - The other jobs still give their instructions from code until they move
   (issues #767 to #771). Until then the parts they share with my mission
   emails are written in both places, with a test keeping the two the same.
+
+Update, 11 December 2026: Simon settled two points the same day (issue
+#774). Simon's line in my voice wins: my mission emails may say what I
+know, what I think and what I would like to find out. They still never
+call themselves a plain or quick question. Sell Roofus also takes its own
+"What you are selling" and "Your competitive advantage" as facts I may
+use, besides the shared About sections. Its brief says again that Method7
+is my first customer and my development environment.
