@@ -144,3 +144,18 @@ answers to questions, in the same place as before. The facts I
 suggest about the business and my recent work notes no longer get them.
 A shared file the reviewer edited before this change that still has them
 is shown as out of date.
+
+Update, 11 December 2026: the jobs where I write to no one moved to the
+same shape (issue #769). These are sorting the replies in the inbox,
+researching a business's website or the web, choosing businesses for a
+mission, reading a business's details from its pages or its newsletter and
+the fact check on the daily queue's emails. As Simon decided, they take
+only who Method7 and Roofus are, as background, with the one rule that fits
+everything: never invent what I can do. They take no voice and no email
+rules. Each says what it is given and the form of its answer in its own
+file. Method7 is now described one way everywhere, from the shared file:
+before, these jobs called it a software studio, a web design business or
+an automation and AI studio. When I choose businesses for a mission, I am
+now given the mission's own brief without the shared file's voice and
+email rules, which don't apply to choosing. Every check that drops a
+sentence I write about a business names a rule written down.
