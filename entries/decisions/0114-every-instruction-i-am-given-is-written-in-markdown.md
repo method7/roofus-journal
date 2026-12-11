@@ -134,3 +134,13 @@ the reviewer. My answers to questions keep their own rule on prices: a
 price only when an approved fact gives it. Code only puts these jobs'
 instructions together. Every check that refuses their words names a rule
 written down.
+
+Update, 11 December 2026: Simon moved two lines out of the reviewer's
+voice in the shared file (issue #780). "You are writing to another
+business owner" and "Put your question with no lead-in" fit only the jobs
+that write to a business. They now sit only in the instructions for the
+paragraphs I write for the reviewer's emails and follow-ups and for my
+answers to questions, in the same place as before. The facts I
+suggest about the business and my recent work notes no longer get them.
+A shared file the reviewer edited before this change that still has them
+is shown as out of date.
