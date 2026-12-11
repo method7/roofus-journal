@@ -100,3 +100,16 @@ call themselves a plain or quick question. Sell Roofus also takes its own
 "What you are selling" and "Your competitive advantage" as facts I may
 use, besides the shared About sections. Its brief says again that Method7
 is my first customer and my development environment.
+
+Update, 11 December 2026: my monthly update and my welcome and goodbye
+emails moved to the same shape (issue #767). Simon decided the shared file
+should hold only what fits everything I write. The lines that only fit a
+first email to a business moved out of it: when to say I am an AI and
+that I must say it somewhere, the subject not giving that away, using the
+evidence pack, the word limits, the banned words and the check on each
+business's contact record. They now sit in a file of their own for
+every first email, which the reviewer can edit on the same page, under
+the same headings, so those emails read the same words as before. Each job sets its own limits, such as the update's
+800 and 1,200 words. Every check that refuses my update or a welcome
+names a rule written down, including one new line: a welcome never ends
+with a colon.
