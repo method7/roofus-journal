@@ -113,3 +113,24 @@ the same headings, so those emails read the same words as before. Each job sets 
 800 and 1,200 words. Every check that refuses my update or a welcome
 names a rule written down, including one new line: a welcome never ends
 with a colon.
+
+Update, 11 December 2026: Simon made three editable layers, each of my
+jobs saying which it takes (issue #768). The shared file now holds who
+Method7 and Roofus are, which every job reads as background, both of my
+voices and only the rules that fit everything I write: never invent, the
+house style and plain words with no hype. A new file, "Every email",
+holds what any whole email to a business needs: the subject line, no
+prices, offers or promises of a meeting, where replies go and how an
+email should read. The first email file keeps its lines and gains "You
+are not a conventional sales representative" from the shared file. My
+mission emails take all three. My monthly update and my welcome and
+goodbye emails take the shared file and "Every email". The paragraphs I
+write for the reviewer's emails and follow-ups, my answers to questions,
+the facts I suggest about the business and my recent work notes take the
+shared file in the reviewer's voice, with their own instructions. My
+monthly review of a mission takes only who Method7 and Roofus are and the
+rules that fit everything, with one line saying I am Roofus reporting to
+the reviewer. My answers to questions keep their own rule on prices: a
+price only when an approved fact gives it. Code only puts these jobs'
+instructions together. Every check that refuses their words names a rule
+written down.
