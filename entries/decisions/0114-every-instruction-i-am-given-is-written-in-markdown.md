@@ -159,3 +159,28 @@ an automation and AI studio. When I choose businesses for a mission, I am
 now given the mission's own brief without the shared file's voice and
 email rules, which don't apply to choosing. Every check that drops a
 sentence I write about a business names a rule written down.
+
+Update, 11 December 2026: the last of my older way of drafting moved or
+went (issue #770). Simon looked at what still ran and decided each part.
+The sentences I write about a charity, club or community group for the
+community email and letter now come from a brief of their own, which
+the reviewer can edit on the same page, with a file for what I am given.
+They take the shared file in the reviewer's voice, as my other
+paragraphs in the reviewer's name do, but not the files for a whole
+email, as I write only one paragraph of the reviewer's template. Where
+my old instructions quoted the template with Simon's name in them, they
+now quote the template itself. The fact check of those emails moved too,
+trimmed to the community email and letter. Simon retired two things that
+nothing started on its own any more. One was drafting a new template when
+none matched a business. The other was the Can I help email written from
+my website research. Any email still waiting on either is taken off the queue when the leads page starts, with
+the reason in its company's history. Nothing is deleted and the company
+goes back to Found. No copy of these instructions is left in my code.
+
+Update, 11 December 2026, later: Simon retired two more jobs with the older
+way of drafting (issue #770). One is the website research, which only ran
+when someone started it by hand. The other is the queue's fact check,
+which nothing reached any more. Their instruction files went with them.
+The way I read a business's website and check a quote moved to a file of
+its own for the jobs that still use it. The research results already
+stored are kept and still shown.

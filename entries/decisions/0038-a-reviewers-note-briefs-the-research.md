@@ -244,3 +244,21 @@ Can I help letters about website faults stopped, on 28 November 2026
 (decision 0062, step 7).
 
 Simon accepted this when the pull request for issue #620 merged.
+
+Update, 11 December 2026: Simon retired the Can I help email (issue
+#770). The research runs only when someone starts it by hand, from the
+command line. The email's template, its prompt and the switch that
+moved a queued business onto it are gone, as are the website findings
+in the queue's fact check. An item still on the Can I help email is
+taken off the queue when the leads page starts, never deleted. Its
+company goes back on Found with the reason in its history. The notes the
+reviewer types and the research results already stored are kept as they
+are.
+
+Update, 11 December 2026, later: Simon retired the website research too
+(issue #770). The command that ran it and its instructions are gone. A
+reviewer's note no longer briefs a research run. It is kept on the record
+and I read it with everything else I hold when I write to the business.
+The research runs already stored are kept, never deleted. They are still shown
+on the record's page. The way I read a website within its limits and
+check that a quote is really on a page stayed, for the jobs that use it.

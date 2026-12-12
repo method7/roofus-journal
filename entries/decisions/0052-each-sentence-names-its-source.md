@@ -155,3 +155,13 @@ the code checks described here, are still used for a Can I help email,
 a proposed template and a reviewer's edit.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+Update, 11 December 2026: the Can I help email and proposed templates
+were retired (issue #770), so no sentence names a website finding any
+more: `finding:<id>` is no longer a source. Labelled sentences are still
+checked for a reviewer's edit of a draft made before decision 0056.
+
+Update, 11 December 2026, later: the queue's fact check, which judged each
+sentence against its own source, was retired too (issue #770). Nothing
+reached it once proposed templates and the Can I help email were gone.
+The code checks of the labels stay.

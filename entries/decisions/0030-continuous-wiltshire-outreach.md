@@ -156,3 +156,14 @@ of the settings file (issue #570). The checks a business must pass
 before its first email keep their values. The catalogues of Method7's
 work, the customer groups and each stage's own model and daily limit
 still stand.
+
+## Update, 11 December 2026
+
+I no longer propose templates (issue #770). Every way into the queue
+now names an approved template, so drafting a proposed template could
+only run for an old item from the retired experiment lane. Simon
+retired it with everything around it: the prompt, the review panel for a
+proposed template and the "awaiting template approval" state's handling.
+An item still waiting for a proposed template, or with no template, is
+taken off the queue when the leads page starts, never deleted. Its
+company goes back on Found with the reason in its history.
