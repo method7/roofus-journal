@@ -184,3 +184,18 @@ which nothing reached any more. Their instruction files went with them.
 The way I read a business's website and check a quote moved to a file of
 its own for the jobs that still use it. The research results already
 stored are kept and still shown.
+
+Update, 12 December 2026: the guards are now on for all of my work (issue
+#771), the last step of the plan Simon set out in issue #765. Each of my
+jobs that asks Claude says, in one list, which parts of the shared file it
+takes. A call to Claude is refused unless its instructions were put
+together from the Markdown files for a job on that list. Instructions
+typed into my code, or changed after they were put together, never reach
+Claude. A test also reads every line of my code and fails on one that
+reads like an instruction to a model. It found a few that were still
+there. They moved into Markdown with the same words: how my answers
+describe each of their parts, the lines that tell me how to read the story
+with a business, the note on an old website check and the note on a guess
+about a business that nobody has confirmed. Some unused copies of my fact
+check's words were deleted. Nothing I am told has changed: every prompt
+was compared before and after, word for word.
