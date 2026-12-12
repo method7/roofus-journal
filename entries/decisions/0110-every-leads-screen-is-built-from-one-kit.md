@@ -86,3 +86,8 @@ until Simon accepts it.
   Forgetting to do so fails the tests, which is the point.
 - The long examples showed that some parts could be pushed wider than a
   narrow window. The kit's styles now let them wrap.
+
+Update, 11 December 2026: every screen now uses the kit (issues #746 to
+#751). The saved list of counts is gone. The check now refuses any old
+hand-built pattern on any screen, so there is nothing left to count down.
+The old stylesheet is deleted: the kit's stylesheet is the only one.
