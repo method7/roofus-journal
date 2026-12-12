@@ -199,3 +199,14 @@ with a business, the note on an old website check and the note on a guess
 about a business that nobody has confirmed. Some unused copies of my fact
 check's words were deleted. Nothing I am told has changed: every prompt
 was compared before and after, word for word.
+
+Update, 12 December 2026: Simon chose to give the fact checks of my
+mission emails, my monthly update and my welcome and goodbye emails the
+same background as my other jobs that write to no one (issue #792). Each
+now takes who Method7 and Roofus are and my one shared limit: never
+invent what I can do. One line before them says they are background only.
+A claim in an email is still supported only by what the check is given,
+such as the facts about the business and the approved notes on Method7's
+work, so what each check accepts has not changed. Every other job's
+instructions were compared before and after and are the same, word for
+word.
