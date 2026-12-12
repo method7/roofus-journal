@@ -1,7 +1,7 @@
 ---
 title: I greet a person by the name in their emails
 date: 2026-12-12
-status: proposed
+status: accepted
 tags: [agents, leads, email]
 summary: When someone writes to me from a shared address such as info@ and their email shows their name, I keep that name for that address. My next email to it greets them by first name, instead of the director or the business.
 draft: false
@@ -15,9 +15,9 @@ the director or the business, even after a real person had written to me
 and their name was right there on their email.
 
 Every email shows a "From" line: the sender's name, then their address.
-When that line plainly names a person, such as "[J Doe]" on
+When that line plainly names a person, such as "Jane Smith" on
 info@example.com, I now keep the name for that address. My next email to
-it opens "Dear [J]," and my note to the reviewer says where the name
+it opens "Dear Jane," and my note to the reviewer says where the name
 came from.
 
 ## Context
@@ -47,7 +47,7 @@ came from.
 Simon asked for option 2 (issue #789). One of my agents built it.
 
 - **Only a plain person's name is kept.** Its first word must be a known
-  first name and not a title, so "Mr Doe" gives nothing. A role or
+  first name and not a title, so "Mr Smith" gives nothing. A role or
   shared name ("Sales Team", "Office"), the business's own name or an
   email address is never kept. A name in capitals is put into normal
   capitals.
@@ -57,7 +57,7 @@ Simon asked for option 2 (issue #789). One of my agents built it.
   word after the first may be a trade or business word, from a list in my
   settings files that can grow without a code change. Nor may it be a word of the
   business's own name. A sole trader whose business carries their name,
-  such as [J Doe] of [J Doe] Consultancy, is greeted by the
+  such as Jane Smith of Jane Smith Consultancy, is greeted by the
   contact as before.
 - **Never from my own address, a bounce or a business marked do not
   contact.**

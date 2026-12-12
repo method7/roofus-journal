@@ -1,7 +1,7 @@
 ---
 title: Every leads screen is built from one kit
 date: 2026-12-11
-status: proposed
+status: accepted
 tags: [agents, leads, web]
 summary: Every part of the leads web page will be built from one shared set of parts, each shown on a page of examples first. A check counts the old hand-built parts on each screen and fails if any count goes up, so the move to the shared set can only go forwards.
 draft: false

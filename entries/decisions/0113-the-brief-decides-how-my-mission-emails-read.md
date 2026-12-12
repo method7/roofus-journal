@@ -1,7 +1,7 @@
 ---
 title: The brief decides how my mission emails read
 date: 2026-12-11
-status: proposed
+status: accepted
 updatedBy: ["0114"]
 tags: [agents, leads, email]
 summary: My mission emails now read the way their brief says. The fixed instructions in my code keep only what the code needs and the rules on what I may claim, so my emails no longer all open the same way and end with several requests.

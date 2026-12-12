@@ -1,7 +1,7 @@
 ---
 title: The queue shows every batch and counts drafts one way
 date: 2026-12-11
-status: proposed
+status: accepted
 tags: [agents, leads, web]
 summary: The Daily queue page now lists every draft waiting for review from every batch, grouped by batch with the oldest first. Its "In review" and the Overview's "Drafts to review" come from one count, so they can't disagree again.
 draft: false

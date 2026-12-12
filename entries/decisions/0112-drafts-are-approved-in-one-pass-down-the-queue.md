@@ -1,7 +1,7 @@
 ---
 title: Drafts are approved in one pass down the queue
 date: 2026-12-11
-status: proposed
+status: accepted
 tags: [agents, leads, web]
 summary: On the Daily queue page each draft now opens where it is listed, with its words and an Approve button that marks it and opens the next one. At the end, one button approves every marked draft, each through the same checks as approving it on its own. Nothing is sent.
 draft: false

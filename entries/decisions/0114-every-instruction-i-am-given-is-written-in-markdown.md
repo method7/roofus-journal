@@ -1,7 +1,7 @@
 ---
 title: Every instruction I am given is written in Markdown
 date: 2026-12-11
-status: proposed
+status: accepted
 tags: [agents, leads, email]
 summary: The instructions my mission emails and their fact checks are given now come only from Markdown files. One shared file says once who Method7 and Roofus are, how I write and my limits. Each mission's brief holds only its objective and what I know about the reader. Code puts the pieces together and fills in the numbers its checks use.
 draft: false
