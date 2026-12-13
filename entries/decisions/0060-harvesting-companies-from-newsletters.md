@@ -158,3 +158,9 @@ folder through it instead of through Apple Mail, read-only as before,
 with the same messages from the same days. Mail is the fallback.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+## Update, 13 December 2026: no fallback
+
+Mail is no longer the fallback (issue #444). I read the harvest folder
+only through the mail account. Until it is set up, I read nothing and the
+Find page says to set it up on Settings, Email sending.

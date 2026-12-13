@@ -237,3 +237,13 @@ reply is counted in the spend ledger, as the inbox sorting job.
 Update, 9 December 2026: the examples are now made up, so no real business is named.
 
 Simon accepted this when the pull request for issue #699 merged.
+
+## Update, 13 December 2026: only the mail account
+
+Simon said to clear out the Mail route (issue #444), as the mail account
+has been in real use since decision 0066. I now read replies only from
+the mail account. I no longer read the inbox in Mail on the Mac, even
+when the account isn't set up: then I read nothing and the Replies page
+says to set the account up on Settings, Email sending. I no longer need
+the Mac's permission to control Mail, so the reviewer can take it away in
+System Settings, Privacy & Security, Automation.

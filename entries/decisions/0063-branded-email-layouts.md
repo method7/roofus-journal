@@ -123,3 +123,10 @@ Update, 28 November 2026: decision 0066 sends every queue email through the emai
 Decision 0071 goes further: every email sent through the mail account
 now goes in the branded layout, not only the follow-ups. Through Mail,
 the fallback, an email still goes as plain text.
+
+## Update, 13 December 2026: no plain text through Mail
+
+The Mail route is gone (issue #444). Every email goes by the mail account,
+so an email with a layout always goes in its layout. Until the account is
+set up, nothing is sent at all, rather than going as plain text through
+Mail.

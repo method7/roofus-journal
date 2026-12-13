@@ -73,3 +73,9 @@ Option 3.
 - A draft written before the signature was edited no longer fits the
   layout. It goes as plain text by the mail account rather than not at
   all. Its history says why.
+
+## Update, 13 December 2026: no plain text through Mail
+
+The plain-text route through Mail is gone (issue #444). Every email goes
+by the mail account, in its layout unless its template says plain. Until
+the account is set up, nothing is sent.

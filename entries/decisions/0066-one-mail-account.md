@@ -102,3 +102,15 @@ inbox, I move the mail I have read into my own folders and mark what I
 dealt with as read. I still never delete anything. Switched off, I only
 read, as described here. Since 29 November 2026 I read the spam folder
 too, so a real reply marked as spam still reaches the reviewer.
+
+## Update, 13 December 2026: no fallback
+
+Simon said to clear out the Mail route (issue #444), as the account has
+been in real use for sending and reading since this decision. Mail on the
+Mac is no longer the fallback. Without the account, or its password, I
+send nothing and read nothing. The pages say to set it up on Settings,
+Email sending. When the account's server can't be reached, nothing goes
+and nothing is logged, so the reviewer can send it again later. Emails
+that went through Mail before keep saying so wherever their history is
+shown. I no longer need permission to control Mail, so the reviewer can
+remove it in System Settings, Privacy & Security, Automation.
