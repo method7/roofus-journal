@@ -1,7 +1,7 @@
 ---
 title: A shortlist is its own list and its note reaches my writing
 date: 2026-12-12
-status: proposed
+status: accepted
 tags: [agents, leads]
 summary: The reviewer can shortlist a company on Found with a short note, to find it again. The shortlist is kept apart from picks and notes, so it changes nothing about who I write to. Its note is shared with my writing, like the reviewer's other notes.
 draft: false
