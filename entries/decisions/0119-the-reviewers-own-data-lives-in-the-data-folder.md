@@ -76,3 +76,20 @@ Option 3, proposed for Simon to decide.
   wait until the move has run on the reviewer's computer.
 - A new business starts with empty lists, which fits Roofus being for
   many businesses.
+
+## Update, 14 December 2026
+
+Simon chose to back up these files with the records (issue #861). Each
+backup, whether made from Settings or by the daily job, now also copies the
+recent work list, What Roofus knows and the mission settings
+(`autonomy.json`) from the data folder into the backups folder, word for
+word. Each copy carries the same date and time as the records file it was
+made with, such as `recent_work-backup-2026-12-14-093000.json`. A file that
+doesn't exist yet is skipped. One that can't be read is left out with the
+reason shown. The records are still backed up.
+
+So the files are now as safe as the records, not only as safe as the data
+folder. There is still no restore button: to put a file back, stop me, then
+copy it into the data folder under its own name, such as
+`recent_work.json`. When `records --purge` deletes a backup over two years
+old, the copies made with it go too.
