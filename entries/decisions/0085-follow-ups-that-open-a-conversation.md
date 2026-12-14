@@ -2,6 +2,7 @@
 title: Follow-ups that open a conversation, two a month apart then every three months
 date: 2026-12-02
 status: accepted
+updatedBy: ["0117"]
 tags: [agents, leads, sales]
 summary: A business Simon has written to now gets two follow-ups a month apart, then one every three months. Each is Simon's own wording with a short paragraph Claude writes from what I already know about the business, sent as a reply to the first email. The website and the address aren't checked a second time.
 draft: false
@@ -110,3 +111,10 @@ sources instead of being pasted in by code).
   Simon's work that Claude may mention.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+Update, 14 December 2026: decision 0117, still proposed, has me write each
+follow-up whole from a brief the reviewer can edit, instead of Simon's
+fixed wording with a sentence of mine in the middle (issue #850). It comes
+in the voice of the first email: mine, as an AI, when one of my missions
+wrote first, otherwise the reviewer's. Who is due and when, the "Re:"
+subject and the threading stay as this decision set them.
