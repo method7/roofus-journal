@@ -105,3 +105,22 @@ Option 2 is proposed. Simon decides.
   the reviewer's reading. My code catches a changed offer sentence and any
   mention of money outside one, but a different way of describing an offer
   with no money in it is caught only by my instructions and the reviewer.
+
+## Update, 14 December 2026
+
+A Founding Ten test email was refused twice the same day. Its words passed
+every check, but its subject, "A new website for half the usual price, for
+ten local businesses", mentioned a price outside an approved sentence. A
+subject is one short phrase, so it could never be one of those sentences
+copied whole. The refusal didn't say it was the subject at fault.
+
+Simon chose to let me write the Founding Ten subject in my own words, with
+one allowance: its only mention of money may be the offer's own claim,
+"half price", "half my usual price", "half the usual price" or "half our
+usual price". These phrases sit with the offer in the list of what Method7
+offers. Any other money word in the subject is still refused, such as a
+pound sign, "cost", "cheap" or "discount". Starting out and the other
+kinds of first email have no such phrases, so their subjects never mention
+money. The old Starting out subject, "Congratulations on your new
+company", never did. Each refusal now says whether the subject or the
+words are at fault. A refused subject is told the phrases it may use.

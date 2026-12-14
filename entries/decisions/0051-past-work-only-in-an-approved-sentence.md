@@ -130,3 +130,13 @@ only over 300, so an email that copies two long approved sentences no
 longer fails on length. Past work in the plural still fails.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+Update, 14 December 2026: an online shop email was refused twice for
+writing "I've built an online shop" where the approved sentence says "the
+online shop". It read correctly, so Simon chose to loosen the check a
+little. An approved sentence now counts as copied when the only
+differences are "a", "an" or "the" added, left out or swapped, the capital
+of its first letter or the punctuation at its end. The words stay as I
+wrote them and the draft's notes tell the reviewer what differed. The same
+goes for an offer's approved sentences. Any other change to a word is
+still refused.
