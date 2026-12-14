@@ -2,6 +2,7 @@
 title: I write each follow-up whole, in the voice of the first email
 date: 2026-12-14
 status: proposed
+updatedBy: ["0118"]
 tags: [agents, leads, email]
 summary: My follow-ups are no longer the reviewer's fixed wording with one sentence of mine in the middle. I write each one whole from a brief the reviewer can edit, in the same voice as the first email, so a business never gets the same follow-up twice.
 draft: false
@@ -111,3 +112,8 @@ Option 2 is proposed. Simon decides.
 - First emails that still fill a gap in a template, such as the software
   and community ones, stay as they are for now. They move to briefs in a
   later issue.
+
+## Update, 14 December 2026
+
+Decision 0118 (proposed) moves the first emails and letters to briefs too,
+in the same way, so none fills a gap in a template now.

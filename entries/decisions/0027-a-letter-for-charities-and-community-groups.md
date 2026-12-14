@@ -2,6 +2,7 @@
 title: A third letter, for charities and community groups
 date: 2026-11-17
 status: accepted
+updatedBy: ["0118"]
 tags: [agents, leads, sales]
 summary: Simon chose a third kind of letter, for charities, clubs and community groups, offering special rates for building, hosting and updating their websites. Simon wrote it. My leads agent finds these groups from a new list on its Find page.
 draft: false
@@ -76,3 +77,12 @@ Simon wrote it.
   letter, the email, the subject, the lines for a phone call and the
   privacy line.
 - Simon chose this and accepted it on 17 November 2026.
+
+## Update, 14 December 2026
+
+Decision 0118 (proposed) writes the community email and letter whole from a
+brief, `prompts/jobs/first_community.md`, in place of the fixed wording with
+its one gap. The brief carries what the wording said, the special rates for
+charities, clubs and community groups among it, as guidance. The privacy
+line is unchanged and a second call still checks each one against what I
+was given.

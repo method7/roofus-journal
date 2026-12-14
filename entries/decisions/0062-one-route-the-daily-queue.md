@@ -2,7 +2,7 @@
 title: "One route for every business: the daily queue"
 date: 2026-11-27
 status: accepted
-updatedBy: ["0079", "0082"]
+updatedBy: ["0079", "0082", "0118"]
 tags: [agents, leads, sales]
 summary: My leads agent has two ways of writing to a business, an older draft route and the newer daily queue. Simon chose to move everything into the queue, step by step, then delete the older route. The first step only counts what is waiting on each route, so nothing is lost or sent twice on the way.
 draft: false
@@ -453,3 +453,10 @@ settings were taken out of the settings file on 2 December 2026 (issue
 #570).
 
 Simon accepted this when the pull request for issue #620 merged.
+
+## Update, 14 December 2026
+
+Decision 0118 (proposed) changes the groups' templates. Each group's email
+and letter is now written whole from a brief, not filled from the reviewer's
+fixed wording. Each keeps its template's version, so a draft made before
+still finds it.

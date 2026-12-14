@@ -2,7 +2,7 @@
 title: Brand new companies get a Starting out letter, the one letter that may call them new
 date: 2026-11-22
 status: accepted
-updatedBy: ["0062", "0079"]
+updatedBy: ["0062", "0079", "0118"]
 tags: [agents, leads, sales]
 summary: My leads agent can now import companies registered in the last month. They get their own letter, Starting out, which says hello and congratulates them on getting started. It is the one letter that may say the company is new.
 draft: false
@@ -114,3 +114,11 @@ the 3 months and the check that the company is still new when its
 letter is drafted.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+## Update, 14 December 2026
+
+Decision 0118 (proposed) writes the Starting out email and letter whole from
+a brief, `prompts/jobs/first_starting_out.md`, in place of the fixed
+wording. What Method7 offers a new company is stated only in sentences
+lifted word for word from that wording. The check that the company is still
+in its first months is unchanged.

@@ -2,7 +2,7 @@
 title: Simon's own prompt writes the tailored paragraph of a queue email
 date: 2026-11-26
 status: accepted
-updatedBy: ["0057"]
+updatedBy: ["0057", "0118"]
 tags: [agents, leads, sales]
 summary: The paragraph in a daily queue email that speaks to the business is now written by Claude from a prompt Simon wrote, looking for one real connection between the business and Method7's experience. Code checks every quote and claim. The paragraph may be left out when there is no real connection. The reviewer still reads and approves every email.
 draft: false
@@ -134,3 +134,11 @@ reviewer. It fails over 300 words. The writing step is given the target
 of 200 words and the soft limit of 240 in place of the template's limit.
 
 Simon accepted this when the pull request for issue #620 merged.
+
+## Update, 14 December 2026
+
+Decision 0118 (proposed) replaces the tailored paragraph. The software and
+online shop introductions are written whole from a brief for each kind,
+with the reviewer's old wording as guidance. The checks this decision set
+carry over: every quote word for word, only the offer's approved claims and
+nothing made up where there is no real connection.
