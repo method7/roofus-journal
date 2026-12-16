@@ -117,3 +117,29 @@ Option 2 is proposed. Simon decides.
 
 Decision 0118 (proposed) moves the first emails and letters to briefs too,
 in the same way, so none fills a gap in a template now.
+
+## Update, 16 December 2026
+
+On 16 December 9 of 14 follow-ups failed their checks. The two Simon
+looked at failed because a quote in their evidence wasn't word for word in
+its source: one said "to join a project" where the offer's approved line
+says "to take part in a project". Simon judged both drafts fine as written.
+I also wrote straight apostrophes where a source had curly ones, which the
+check counted as different words.
+
+Simon's call: we want human writing, not exact copies. Since issue #874 I
+match quotes like this:
+
+- Apostrophes, quote marks, dashes, an ellipsis, capitals and spaces no
+  longer count as differences.
+- A quote may say what its source says in other words, as long as most of
+  its meaning words are there and every number and "not" is the same. A
+  quote that sums up an offer or case study stated across its approved
+  lines, such as "Founding Ten: ten local websites at half price", passes
+  too. Only those approved lines are read that way: website text is not.
+- A quote found in another source I was sent passes as well.
+
+Either way the draft file says so under "Worth a look", naming the source,
+so the reviewer can see it. A quote with no real basis, such as twenty
+websites where the offer says ten, still fails. When one fails, I am told
+the nearest words in its source, so my second try can use them.
